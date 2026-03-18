@@ -1,0 +1,26 @@
+{
+  "name": "crm",
+  "version": "1.0.0",
+  "description": "CRM plugin — contacts, activities, pipeline, and leads",
+  "author": "YourFinanceWORKS",
+  "license": "AGPLv3",
+  "license_tier": "agpl",
+  "database_tables": [
+    "crm_contacts",
+    "crm_activities",
+    "crm_pipeline_stages",
+    "crm_deals",
+    "crm_deal_stage_history",
+    "crm_leads",
+    "crm_lead_notes"
+  ],
+  "api_routes": [
+    { "path": "/api/v1/crm/contacts",   "methods": ["GET", "POST"],             "description": "Contacts" },
+    { "path": "/api/v1/crm/activities", "methods": ["GET", "POST"],             "description": "Activities" },
+    { "path": "/api/v1/crm/pipeline",   "methods": ["GET"],                     "description": "Pipeline summary" },
+    { "path": "/api/v1/crm/deals",      "methods": ["GET", "POST"],             "description": "Deals" },
+    { "path": "/api/v1/crm/stages",     "methods": ["GET", "POST"],             "description": "Pipeline stages" },
+    { "path": "/api/v1/crm/leads",      "methods": ["GET", "POST"],             "description": "Leads" }
+  ],
+  "features": ["contacts", "activities", "pipeline", "leads"]
+}
