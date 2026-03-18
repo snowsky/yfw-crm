@@ -22,8 +22,8 @@ export const pluginRoutes: PluginRouteConfig[] = [
 ];
 
 export const navItems: PluginNavItem[] = [
-  { id: "crm-contacts",   path: "/crm/contacts",   label: "Contacts",   icon: "Users",         priority: 30 },
-  { id: "crm-activities", path: "/crm/activities", label: "Activities", icon: "CalendarCheck",  priority: 31 },
-  { id: "crm-pipeline",   path: "/crm/pipeline",   label: "Pipeline",   icon: "FolderKanban",   priority: 32 },
-  { id: "crm-leads",      path: "/crm/leads",      label: "Leads",      icon: "UserPlus",       priority: 33 },
+  { id: "crm", path: "/crm/contacts",   label: "Contacts",   icon: "Users",        priority: 30 },
+  { id: "crm", path: "/crm/activities", label: "Activities", icon: "CalendarCheck", priority: 31 },
+  { id: "crm", path: "/crm/pipeline",   label: "Pipeline",   icon: "FolderKanban",  priority: 32 },
+  { id: "crm", path: "/crm/leads",      label: "Leads",      icon: "UserPlus",      priority: 33 },
 ];
