@@ -16,7 +16,7 @@ try:
         from core.utils.column_encryptor import EncryptedColumn
         from sqlalchemy import Column
 
-        def string_column(**kwargs) -> Column:
+        def string_column(length: int = 500, **kwargs) -> Column:
             """Encrypted string column (plugin mode)."""
             return Column(EncryptedColumn(), **kwargs)
 
